@@ -1,0 +1,2 @@
+UPLOAD_FOLDER = "uploads/resumes"
+SHORTLIST_THRESHOLD = 60
