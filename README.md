@@ -1,0 +1,1 @@
+An AI-powered resume screening tool built with Python and Flask. Users can upload a job description along with multiple candidate resumes (PDFs), and the app extracts and preprocesses text from each resume, then ranks candidates based on relevance to the job description.
